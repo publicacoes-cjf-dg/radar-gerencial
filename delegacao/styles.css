@@ -81,7 +81,7 @@ h3 { color: var(--blue-800); }
 .hero-scene img { position: absolute; display: block; border-radius: 0; box-shadow: none; }
 .hero-logo { z-index: 3; top: 4%; left: 5%; width: 40%; opacity: .98; filter: drop-shadow(0 3px 7px rgba(0, 34, 50, .24)); }
 .hero-target { z-index: 2; top: 18%; left: 37%; width: 28%; opacity: .18; animation: target-pulse 4s ease-in-out infinite; }
-.hero-olivia { z-index: 4; bottom: -2%; left: 5%; width: 47%; transform: translate(calc(var(--move-x) * -.5), calc(var(--move-y) * -.5)); filter: drop-shadow(0 18px 20px rgba(0,20,30,.32)); transition: transform .25s ease-out; }
+.hero-olivia { z-index: 4; bottom: -2%; left: 5%; width: 34%; transform: translate(calc(var(--move-x) * -.5), calc(var(--move-y) * -.5)); filter: drop-shadow(0 18px 20px rgba(0,20,30,.32)); transition: transform .25s ease-out; }
 .hero-tomas { z-index: 5; right: 5%; bottom: -2%; width: 38%; transform: translate(var(--move-x), var(--move-y)); filter: drop-shadow(0 18px 20px rgba(0,20,30,.34)); transition: transform .25s ease-out; }
 @keyframes target-pulse { 0%,100% { transform: scale(.95); opacity: .13; } 50% { transform: scale(1.06); opacity: .25; } }
 
