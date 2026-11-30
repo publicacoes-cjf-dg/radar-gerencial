@@ -5,6 +5,7 @@ Publicações web interativas do Radar Gerencial da Diretoria-Geral do Conselho 
 ## Edições
 
 - [Delegar para garantir continuidade](./delegacao/)
+- [Guia prático: criar um plano de delegação e baixar em Word](./delegacao/guia-pratico/)
 
 ## Publicação
 

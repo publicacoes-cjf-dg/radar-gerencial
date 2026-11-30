@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guia prático Radar Gerencial para planejar uma delegação com resultado, autonomia, apoio e acompanhamento claros.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Guia prático de delegação | Radar Gerencial">
+  <meta property="og:description" content="Preencha o roteiro no navegador e gere um plano de delegação editável em Word.">
+  <meta property="og:url" content="https://publicacoes-cjf-dg.github.io/radar-gerencial/delegacao/guia-pratico/">
+  <meta property="og:image" content="https://publicacoes-cjf-dg.github.io/radar-gerencial/delegacao/assets/share-card.png">
+  <link rel="icon" href="../assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon-512.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <title>Guia prático de delegação | Radar Gerencial</title>
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topbar">
+    <a class="brand" href="../" aria-label="Radar Gerencial, edição sobre delegação">
+      <img src="../assets/designer/gnp-logo-light.svg" alt="Gestão na Prática">
+      <span><small>Radar Gerencial</small><strong>Guia prático</strong></span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="chapter-nav">Seções</button>
+    <nav id="chapter-nav" class="chapter-nav" aria-label="Seções do guia">
+      <a href="#como-usar">Como usar</a><a href="#roteiro">Montar plano</a><a href="#exportar">Gerar Word</a>
+    </nav>
+    <div class="progress-track" aria-hidden="true"><span id="reading-progress"></span></div>
+  </header>
+
+  <main id="conteudo">
+    <section id="inicio" class="hero chapter" data-label="Início">
+      <div class="hero-copy">
+        <p class="eyebrow">Radar Gerencial · Guia prático</p>
+        <h1>Delegar com clareza. <span>Desenvolver capacidade.</span></h1>
+        <p class="lead">Transforme uma atividade importante em um acordo de trabalho que a equipe consiga executar, acompanhar e sustentar.</p>
+        <p class="hero-sub">Um roteiro para sair da intenção “pode tocar” e combinar resultado, autonomia, recursos e pontos de apoio.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#roteiro">Começar meu plano</a>
+          <a class="button button-quiet" href="../">Conhecer a edição do Radar</a>
+        </div>
+        <p class="privacy-note"><span aria-hidden="true">●</span> O que você preencher fica neste navegador. Nada é enviado ou salvo pela página.</p>
+      </div>
+      <figure class="hero-art" aria-label="Olívia e Tomás conversam sobre delegação">
+        <div class="hero-scene">
+          <img class="scene-logo" src="../assets/designer/gnp-logo-light.svg" alt="Gestão na Prática">
+          <img class="scene-target" src="../assets/designer/target.svg" alt="" aria-hidden="true">
+          <img class="scene-olivia" src="../assets/designer/olivia-full-a.svg" alt="Olívia, chefe de seção">
+          <img class="scene-tomas" src="../assets/designer/tomas-full-b.svg" alt="Tomás, gestor">
+          <span class="scene-caption">Autonomia com direção e apoio</span>
+        </div>
+      </figure>
+    </section>
+
+    <section id="como-usar" class="chapter blue-wash" data-label="Como usar">
+      <div class="section-inner">
+        <p class="eyebrow">Da leitura à prática</p>
+        <h2>O Radar vira guia quando a conversa produz um acordo</h2>
+        <p class="intro">Delegar não é repassar uma tarefa e desaparecer. É escolher um trabalho adequado, explicar o resultado, definir o espaço de decisão e combinar como pedir ajuda e acompanhar riscos.</p>
+        <div class="path-grid" aria-label="As quatro passagens do guia">
+          <article><span>01</span><h3>Escolha</h3><p>Identifique uma entrega relevante que possa ser transferida por inteiro ou em uma parte observável.</p></article>
+          <article><span>02</span><h3>Combine</h3><p>Esclareça propósito, resultado esperado, limites, recursos e prazo.</p></article>
+          <article><span>03</span><h3>Acompanhe</h3><p>Defina marcos e evidências. Controle o risco, sem controlar cada movimento.</p></article>
+          <article><span>04</span><h3>Aprenda</h3><p>Revise o que funcionou e atualize o procedimento para a equipe.</p></article>
+        </div>
+        <div class="character-note">
+          <img src="../assets/designer/olivia-point.webp" alt="Olívia apontando para o roteiro">
+          <p><strong>Olívia pergunta:</strong> “O que eu posso decidir sem precisar voltar para você?” Use o roteiro abaixo para construir uma resposta concreta junto com a pessoa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="roteiro" class="chapter" data-label="Montar plano">
+      <div class="section-inner">
+        <p class="eyebrow">Seu plano de delegação</p>
+        <h2>Construa o acordo, uma decisão de cada vez</h2>
+        <p class="intro">Preencha o que já sabe. Use as perguntas como apoio para conversar com a pessoa, não como formulário burocrático. Você pode voltar e ajustar qualquer etapa antes de gerar o documento.</p>
+        <div class="wizard-shell">
+          <div class="wizard-head">
+            <div><span id="step-label">Etapa 1 de 5</span><strong id="step-title">Escolha o trabalho</strong></div>
+            <div class="wizard-progress" role="progressbar" aria-label="Progresso do roteiro" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1"><i id="wizard-progress"></i></div>
+          </div>
+          <div class="step-tabs" role="tablist" aria-label="Etapas do plano">
+            <button type="button" role="tab" id="step-tab-1" aria-selected="true" aria-controls="step-1" data-step="0"><span>1</span><b>Trabalho</b></button>
+            <button type="button" role="tab" id="step-tab-2" aria-selected="false" aria-controls="step-2" data-step="1"><span>2</span><b>Pessoa</b></button>
+            <button type="button" role="tab" id="step-tab-3" aria-selected="false" aria-controls="step-3" data-step="2"><span>3</span><b>Autonomia</b></button>
+            <button type="button" role="tab" id="step-tab-4" aria-selected="false" aria-controls="step-4" data-step="3"><span>4</span><b>Apoio</b></button>
+            <button type="button" role="tab" id="step-tab-5" aria-selected="false" aria-controls="step-5" data-step="4"><span>5</span><b>Acordo</b></button>
+          </div>
+          <form id="delegation-form" autocomplete="off">
+            <section class="step-panel" id="step-1" role="tabpanel" aria-labelledby="step-tab-1" data-title="Escolha o trabalho">
+              <div class="panel-intro"><span class="panel-number">01</span><div><h3>Qual trabalho precisa ser transferido?</h3><p>Comece por uma entrega concreta. Se a atividade inteira ainda não puder ser delegada, escolha uma parte completa e observável.</p></div></div>
+              <div class="form-grid">
+                <label class="field wide">Atividade, tarefa ou projeto<input name="task" required maxlength="180" placeholder="Ex.: preparar e atualizar o painel mensal de prazos"></label>
+                <label class="field">Por que isso importa agora?<textarea name="purpose" rows="3" maxlength="500" placeholder="Risco, objetivo ou necessidade da unidade"></textarea></label>
+                <label class="field">Qual resultado deve existir?<textarea name="result" rows="3" maxlength="500" placeholder="Descreva a entrega final, não apenas os passos"></textarea></label>
+                <label class="field wide">Como reconhecer uma entrega bem-feita?<textarea name="quality" rows="3" maxlength="500" placeholder="Critérios, padrão de qualidade, prazo ou evidência"></textarea></label>
+              </div>
+              <aside class="prompt"><strong>Tomás lembra</strong><p>Delegar não é passar “o que me incomoda”. Conecte a atividade ao que a unidade precisa entregar e ao que a equipe precisa aprender.</p></aside>
+            </section>
+            <section class="step-panel" id="step-2" role="tabpanel" aria-labelledby="step-tab-2" data-title="Escolha a pessoa" hidden>
+              <div class="panel-intro"><span class="panel-number">02</span><div><h3>Quem vai assumir e o que essa pessoa precisa?</h3><p>Considere contato com a rotina, disponibilidade real, conhecimentos e oportunidade de desenvolvimento. Não transforme confiança em sobrecarga.</p></div></div>
+              <div class="form-grid">
+                <label class="field">Pessoa responsável<input name="delegatee" maxlength="120" placeholder="Nome ou função"></label>
+                <label class="field">Substituto ou apoio, se houver<input name="backup" maxlength="120" placeholder="Nome, função ou equipe"></label>
+                <label class="field">O que ela já domina?<textarea name="strengths" rows="3" maxlength="500" placeholder="Experiência, conhecimentos e contato com a atividade"></textarea></label>
+                <label class="field">Que competência pode desenvolver?<textarea name="development" rows="3" maxlength="500" placeholder="Aprendizagem útil para a pessoa e para a unidade"></textarea></label>
+                <label class="field wide">O que precisa sair, reduzir ou ser redistribuído para caber na agenda?<textarea name="capacity" rows="3" maxlength="500" placeholder="Registre ajustes de prioridade e disponibilidade combinados"></textarea></label>
+              </div>
+              <aside class="prompt prompt-green"><strong>Pergunta de Olívia</strong><p>“O que muda na minha carga de trabalho para que esta nova responsabilidade seja viável?”</p></aside>
+            </section>
+            <section class="step-panel" id="step-3" role="tabpanel" aria-labelledby="step-tab-3" data-title="Defina a autonomia" hidden>
+              <div class="panel-intro"><span class="panel-number">03</span><div><h3>Que decisões a pessoa pode tomar?</h3><p>Escolha um nível inicial para esta atividade. O nível pode crescer com a experiência, os riscos e a confiança construída.</p></div></div>
+              <div class="authority-picker" role="radiogroup" aria-label="Nível de autonomia">
+                <label><input type="radio" name="authority" value="1"><span class="authority-num">1</span><strong>Levante dados</strong><small>Eu decido com base nas informações.</small></label>
+                <label><input type="radio" name="authority" value="2"><span class="authority-num">2</span><strong>Compare</strong><small>Apresente alternativas e critérios.</small></label>
+                <label><input type="radio" name="authority" value="3" checked><span class="authority-num">3</span><strong>Recomende</strong><small>Traga uma proposta para validação.</small></label>
+                <label><input type="radio" name="authority" value="4"><span class="authority-num">4</span><strong>Decida</strong><small>Avise antes de executar.</small></label>
+                <label><input type="radio" name="authority" value="5"><span class="authority-num">5</span><strong>Decida e execute</strong><small>Informe depois.</small></label>
+              </div>
+              <div class="form-grid authority-details">
+                <label class="field">Decisões que pode tomar sem consulta<textarea name="decisions" rows="3" maxlength="600" placeholder="Inclua limites e exemplos de decisões"></textarea></label>
+                <label class="field">Decisões que precisam de validação<textarea name="approval" rows="3" maxlength="600" placeholder="O que exige consulta prévia e por quê"></textarea></label>
+                <label class="field wide">O que não pode ser transferido nesta atividade?<textarea name="nondelegable" rows="3" maxlength="500" placeholder="Responsabilidade final, autoridade formal ou decisões sensíveis"></textarea></label>
+              </div>
+              <aside class="prompt"><strong>Princípio do Radar</strong><p>Autoridade compatível com capacidade e consequência do erro. Delegar a execução não apaga a responsabilidade gerencial pelo conjunto.</p></aside>
+            </section>
+            <section class="step-panel" id="step-4" role="tabpanel" aria-labelledby="step-tab-4" data-title="Combine recursos e acompanhamento" hidden>
+              <div class="panel-intro"><span class="panel-number">04</span><div><h3>Que apoio, marcos e sinais protegem o resultado?</h3><p>Combine recursos antes do início e checkpoints proporcionais à criticidade e à experiência. O objetivo é reduzir surpresas, não vigiar cada movimento.</p></div></div>
+              <div class="form-grid">
+                <label class="field">Recursos, acessos, dados ou contatos necessários<textarea name="resources" rows="3" maxlength="600" placeholder="Inclua documentos, sistemas, pessoas e modelos"></textarea></label>
+                <label class="field">Prazo final e primeiro passo<input name="deadline" maxlength="180" placeholder="Ex.: primeira versão até 18/12; começar pela revisão dos dados"></label>
+                <label class="field">Marcos e evidências de progresso<textarea name="checkpoints" rows="4" maxlength="700" placeholder="Quando conversaremos? O que deverá estar pronto ou demonstrável? Qual evidência veremos?"></textarea></label>
+                <label class="field">Quando pedir ajuda ou escalar um risco?<textarea name="escalation" rows="4" maxlength="700" placeholder="Sinais, limites ou situações que exigem aviso imediato"></textarea></label>
+                <label class="field wide">Como o gestor dará suporte sem retomar a tarefa?<textarea name="support" rows="3" maxlength="500" placeholder="Disponibilidade, decisões, feedback ou obstáculos que serão removidos"></textarea></label>
+              </div>
+              <aside class="prompt prompt-green"><strong>Check-in útil</strong><p>O que avançou? Qual é o próximo resultado observável? Que risco apareceu? Que decisão você recomenda? De que apoio precisa?</p></aside>
+            </section>
+            <section class="step-panel" id="step-5" role="tabpanel" aria-labelledby="step-tab-5" data-title="Feche o acordo" hidden>
+              <div class="panel-intro"><span class="panel-number">05</span><div><h3>Transforme o plano em conversa e aprendizagem</h3><p>Leia o resumo, ajuste o que estiver implícito e peça que a pessoa explique o combinado com as próprias palavras.</p></div></div>
+              <div class="form-grid">
+                <label class="field">Primeira conversa ou data do acordo<input name="agreementDate" placeholder="Ex.: 10/12/2026"></label>
+                <label class="field">Próxima revisão do acordo<input name="reviewDate" placeholder="Ex.: após o primeiro ciclo"></label>
+                <label class="field wide">Como saberemos se a delegação funcionou?<textarea name="success" rows="3" maxlength="500" placeholder="Continuidade, qualidade, autonomia ou aprendizagem observável"></textarea></label>
+                <label class="field wide">Observações para a conversa<textarea name="notes" rows="3" maxlength="500" placeholder="Dúvidas a validar com a pessoa; não inclua dados desnecessários"></textarea></label>
+              </div>
+              <div class="document-preview" id="document-preview" aria-live="polite">
+                <div class="preview-heading"><img src="../assets/designer/gnp-logo.svg" alt="Gestão na Prática"><span>Prévia do documento</span></div>
+                <div id="preview-content"><p>Preencha a atividade na primeira etapa para começar sua prévia.</p></div>
+              </div>
+              <aside class="prompt"><strong>Fechamento de Tomás</strong><p>Peça à pessoa para dizer qual é o resultado, o que pode decidir, qual será o primeiro passo e em que situação vai procurar apoio.</p></aside>
+            </section>
+            <div class="wizard-controls">
+              <button type="button" class="button button-outline" id="prev-step" disabled>Voltar</button>
+              <p id="form-status" aria-live="polite">Você pode preencher e voltar para ajustar as respostas.</p>
+              <button type="button" class="button button-primary" id="next-step">Próxima etapa <span aria-hidden="true">→</span></button>
+              <button type="button" class="button button-primary" id="make-docx" hidden>Baixar plano em Word <span aria-hidden="true">↓</span></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="exportar" class="chapter finale" data-label="Gerar Word">
+      <div class="section-inner finale-inner">
+        <p class="eyebrow">Da tela para a conversa</p>
+        <h2>Seu plano fica editável e pronto para combinar</h2>
+        <div class="export-grid">
+          <div><img src="../assets/designer/tomas-full-c.svg" alt="Tomás, gestor" class="export-character"><blockquote>“O plano não substitui a conversa. Ele ajuda a tornar explícito o que poderíamos deixar subentendido.”</blockquote></div>
+          <div class="export-card">
+            <h3>O documento Word organiza</h3>
+            <ul><li>atividade e resultado esperado;</li><li>responsável, apoio e desenvolvimento;</li><li>nível de autonomia e limites;</li><li>recursos, prazos e checkpoints;</li><li>critérios de sucesso e revisão.</li></ul>
+            <p>Depois de baixar, revise o conteúdo com a pessoa responsável e adapte o plano à realidade da unidade. A página não pontua nem armazena as respostas.</p>
+            <a class="button button-light" href="#roteiro">Voltar ao meu roteiro</a>
+          </div>
+        </div>
+        <p class="closing-line">Delegar é ampliar aquilo que a equipe consegue decidir, entregar e sustentar.</p>
+      </div>
+    </section>
+  </main>
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Voltar ao início">↑</button>
+  <script src="app.js"></script>
+</body>
+</html>
