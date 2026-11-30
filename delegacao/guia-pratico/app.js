@@ -139,7 +139,7 @@ function zipStore(entries) {
 }
 function buildDocx() {
   const content=[];
-  content.push(para(run("RADAR GERENCIAL · GESTÃO NA PRÁTICA",true,"617844"),"Subtitle","center"));
+  content.push(para(run("FAROL GERENCIAL · GESTÃO NA PRÁTICA",true,"617844"),"Subtitle","center"));
   content.push(para(run("PLANO DE DELEGAÇÃO",true,"004F70"),"Title","center"));
   content.push(para(run("Guia prático · Roteiro para conversa e acompanhamento"),"Subtitle","center"));
   content.push(para(run("Orientação: ",true)+run("revise este plano com a pessoa responsável. Complete os itens ‘A combinar’ e ajuste limites, recursos e prazos à realidade da unidade.")));
@@ -156,7 +156,7 @@ function buildDocx() {
 wordButton.addEventListener("click",()=>{
   if(!value("task")){showStep(0);form.elements.namedItem("task").focus();status.textContent="Informe a atividade antes de gerar o plano.";return;}
   wordButton.disabled=true;wordButton.textContent="Preparando documento…";
-  try{const href=URL.createObjectURL(buildDocx()),anchor=document.createElement("a");anchor.href=href;anchor.download="Radar-Gerencial-Plano-de-Delegacao.docx";anchor.click();setTimeout(()=>URL.revokeObjectURL(href),1500);status.textContent="Documento Word gerado. Revise o acordo com a pessoa responsável.";}
+  try{const href=URL.createObjectURL(buildDocx()),anchor=document.createElement("a");anchor.href=href;anchor.download="Farol-Gerencial-Plano-de-Delegacao.docx";anchor.click();setTimeout(()=>URL.revokeObjectURL(href),1500);status.textContent="Documento Word gerado. Revise o acordo com a pessoa responsável.";}
   catch(error){console.error("Falha ao gerar o DOCX",error);status.textContent="Não foi possível gerar o Word agora. Tente novamente.";}
   finally{wordButton.disabled=false;wordButton.innerHTML='Baixar plano em Word <span aria-hidden="true">↓</span>';}
 });
